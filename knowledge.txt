@@ -1,0 +1,10 @@
+Retrieval-Augmented Generation (RAG) is an AI architecture that combines information retrieval with text generation.
+
+RAG retrieves relevant documents from a knowledge base and provides them to the language model as context before generating an answer.
+
+Benefits of RAG:
+1. Reduces hallucinations
+2. Uses external knowledge
+3. Can answer questions about private documents
+
+LangChain is a framework for building LLM applications.
